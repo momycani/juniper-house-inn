@@ -1,0 +1,38 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  role="img"
+  aria-label="Juniper House Inn"
+>
+  <rect width="64" height="64" rx="12" fill="#24382f" />
+
+  <path
+    d="M13 34 32 17l19 17"
+    fill="none"
+    stroke="#f7f2e8"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M18 31v19h28V31"
+    fill="none"
+    stroke="#f7f2e8"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M28 50V38h8v12"
+    fill="none"
+    stroke="#bc9563"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M48 16c-7 1-11 5-12 12 7-1 11-5 12-12Z"
+    fill="#81917d"
+  />
+</svg>
